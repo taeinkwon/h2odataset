@@ -34,7 +34,7 @@ We provide three different modes (views):
 - ego: download only egocentric-view data.
 - pose: download only pose (hand, object, egocentric view) without RGB-D images.
 
-# Dataset Structure 
+# Dataset Structure
 
 <pre>
 .
@@ -67,7 +67,7 @@ We provide three different modes (views):
 </pre>
 
 cam0 ~ cam3 are fixed cameras. cam4 is an head-mounted camera (egocentric view). <br>
-train_sequences = ['subject1/h1', 'subject1/h2', 'subject1/k1', 'subject1/k2', 'subject1/o1', 'subject1/o2', 'subject2/h1', 'subject2/h2', 'subject2/k1', 
+train_sequences = ['subject1/h1', 'subject1/h2', 'subject1/k1', 'subject1/k2', 'subject1/o1', 'subject1/o2', 'subject2/h1', 'subject2/h2', 'subject2/k1',
 'subject2/k2', 'subject2/o1', 'subject2/o2', 'subject3/h1', 'subject3/h2', 'subject3/k1'] (subject 1,2,3) <br>
 val_sequences = ['subject3/k2', 'subject3/o1', 'subject3/o2'] (subject 3)<br>
 test_sequences  = ['subject4/h1', 'subject4/h2', 'subject4/k1', 'subject4/k2', 'subject4/o1', 'subject4/o2'] (subject4)<br>
@@ -89,10 +89,10 @@ cam_to_world rotion matrix <br>
 ### hand_pose
 cam_to_hand <br>
 1 (whether annotate or not, 0: not annotate 1: annotate) + 21 * 3 (x, y, z in order) + 1 + 21 * 3 (right hand) <br>
-First 64 numbers belong to the left hand. Next 64 numbers belong to the right hand 
+First 64 numbers belong to the left hand. Next 64 numbers belong to the right hand
 ### hand_pose_MANO
 1 (whether annotate or not, 0: not annotate 1: annotate) + 3 translation values + 48 pose values + 10 shape values + 1 + 3 + 48 + 10 (right hand) <br>
-First 59 numbers belong to the left hand. Next 59 numbers belong to the right hand 
+First 62 numbers belong to the left hand. Next 62 numbers belong to the right hand
 ### obj_pose
 cam_to_obj <br>
 1 (object class) + 21 * 3 (x, y, z in order) <br>
